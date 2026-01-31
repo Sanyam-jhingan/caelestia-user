@@ -1,0 +1,11 @@
+# Ignore caelestia base sync files
+*.lock
+*.json.bak
+
+# Keep only these files
+!.gitignore
+!README.md
+!cli.json
+!hypr-user.conf
+!hypr-vars.conf
+!shell.json
